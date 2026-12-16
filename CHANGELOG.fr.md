@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=872489e3e6ff7a272f29fba2df2bd91aef1c6bde1f80f55e3fef40a3add03e0a -->
+<!-- phil-dev source-sha256=bc50bf913b736db82a0e5ce412698e6fd58b74f029e3ab3120c2847a86d91d25 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,9 +7,15 @@ Tous les changements notables de `phil/phone-bundle` sont consignés dans ce fic
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.2.1-alpha - 2026-12-16
 
-La prochaine version est la 0.2.0-alpha.
+### Sécurité
+
+- Exige `symfony/form` et `symfony/validator` en 8.2.2 : les versions de sécurité de Symfony du 2026-12-16 corrigent les
+  avis sur les versions antérieures, qui ne sont plus acceptées. Les avis corrigés : `symfony/form` `CVE-2026-151734` et
+  `CVE-2026-149616` ; `symfony/validator` `CVE-2026-151738` (élevé).
+
+## 0.2.0-alpha - 2026-12-01
 
 ### Ajouté
 
