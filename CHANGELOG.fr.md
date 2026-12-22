@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=bc50bf913b736db82a0e5ce412698e6fd58b74f029e3ab3120c2847a86d91d25 -->
+<!-- phil-dev source-sha256=5bef0e70ef955ef5da808f7ddaf45be0a7b0aaba76d6b5229ea6eccbe77dc3cb -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,14 @@
 Tous les changements notables de `phil/phone-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.2-alpha - 2026-12-22
+
+### Sécurité
+
+- Refuse `twig/twig` avant la 3.32.1 quand il est installé : la version de sécurité de Twig du 2026-12-21 corrige les
+  avis sur les versions antérieures, qui ne sont plus acceptées. Les avis corrigés : `CVE-2026-156287` (élevé),
+  `CVE-2026-156288`, `CVE-2026-156285` et `CVE-2026-156286`.
 
 ## 0.2.1-alpha - 2026-12-16
 
